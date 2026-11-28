@@ -1,0 +1,16 @@
+{
+  "include": ["./src"],
+  "compilerOptions": {
+    "target": "es2025", // The target property in tsconfig.json tells the TypeScript compiler which ECMAScript (JavaScript) version it should generate when compiling TypeScript into JavaScript.
+    "module": "esnext", // The module property specifies which module system TypeScript should use in the compiled JavaScript code, such as ES Modules or CommonJS.
+    "strict": true, // The strict property in the tscofig enable the strict type check rules it help us to catch the bug in the development stage.
+    "outDir": "./dist", // It tell the typescript to where compiled code should be stored in this case it's dist
+    "rootDir": "./src", // Root dir tells the typescript which directory to take as a base when compiling the javascript code
+    "skipLibCheck": false, // The skiplib check property used for skipping the type check on the declaration file ends with .d.ts file it help use to make the type checking faster and avoid error from the declarative files,
+    "sourceMap": true, // When the source map is true the typescript create a new file called .js.map that has reference of the typescript code and compiled code if any error occurs it check the .map file and in terminal it tell the exact line number for us.
+    "esModuleInterop": true, // The esModuleInterop property helps TypeScript work with both CommonJS and ES Modules, allowing us to import CommonJS packages using ES Module import syntax.
+    "forceConsistentCasingInFileNames": true, // this property ensure that the imported file name and actual file name should be matched in terms of uppercase and lowercase.
+    "experimentalDecorators": true, // The experimentalDecorators property enables legacy decorators in TypeScript, allowing us to add metadata or behaviour to classes, methods, properties, and parameters.
+    "emitDecoratorMetadata": true // The emitDecoratorMetadata property tells TypeScript to generate additional type information for decorated code, allowing frameworks to access that information at runtime for features like dependency injection.
+  }
+}
